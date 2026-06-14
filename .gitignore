@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Mac OS specific
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.env
+
+# Data and Output (Không đẩy file dữ liệu lên GitHub để tránh phồng dung lượng repo)
+data/*.csv
+data/*.log
+data/*.json
+captures/*.pcap
+captures/*.json
+!data/.gitkeep
+!captures/.gitkeep
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
